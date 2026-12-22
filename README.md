@@ -57,10 +57,10 @@ weather_app/
    npm install
    ```
 
-3. Create a `.env` file in the root directory and add your API keys:
+3. Copy `.env.example` to `.env`, then put your OpenWeatherMap key in `EXPO_PUBLIC_WEATHER_MAP_APP_ID`:
 
-   ```
-   WEATHER_API_KEY=your_api_key_here
+   ```bash
+   cp .env.example .env
    ```
 
 4. Start the development server:
